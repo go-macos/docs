@@ -5,7 +5,7 @@ weight: 20
 
 # Modules {#modules}
 
-The 30 modules of **go-macos**. Each links to its source and to
+The 32 modules of **go-macos**. Each links to its source and to
 its generated API reference.
 
 | Module | Reference |
@@ -30,6 +30,7 @@ its generated API reference.
 | [`launchagent`](https://github.com/go-macos/launchagent) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/launchagent) |
 | [`localauthentication`](https://github.com/go-macos/localauthentication) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/localauthentication) |
 | [`metal`](https://github.com/go-macos/metal) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/metal) |
+| [`metallib`](https://github.com/go-macos/metallib) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/metallib) |
 | [`multitouch`](https://github.com/go-macos/multitouch) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/multitouch) |
 | [`notify`](https://github.com/go-macos/notify) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notify) |
 | [`objc`](https://github.com/go-macos/objc) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/objc) |
