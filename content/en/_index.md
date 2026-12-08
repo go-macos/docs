@@ -8,7 +8,7 @@ weight: 10
 The macOS foundation, all of it CGO-free through purego: the shared Objective-C runtime bridge, real AppKit controls embedded in a Go-painted window, Keychain and Touch ID, notifications and menu-bar items, screen-lock and sleep detection, accessibility, global hotkeys, login items and launch agents, IOKit HID, DiskArbitration, hardware audio and video decode, ScreenCaptureKit capture, and virtual displays the desktop extends onto.
 
 Part of the **Desktop & widgets** family of the
-[pure-Go ecosystem](https://go-desktop.github.io/) — 32 modules,
+[pure-Go ecosystem](https://go-desktop.github.io/) — 34 modules,
 all `CGO_ENABLED=0`.
 
 ## What is here {#what-is-here}
