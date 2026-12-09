@@ -5,13 +5,14 @@ weight: 20
 
 # Modules {#modules}
 
-The 30 modules of **go-macos**. Each links to its source and to
+The 34 modules of **go-macos**. Each links to its source and to
 its generated API reference.
 
 | Module | Reference |
 | --- | --- |
 | [`accessibility`](https://github.com/go-macos/accessibility) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/accessibility) |
 | [`appbundle`](https://github.com/go-macos/appbundle) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/appbundle) |
+| [`appdmg`](https://github.com/go-macos/appdmg) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/appdmg) |
 | [`appicon`](https://github.com/go-macos/appicon) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/appicon) |
 | [`appkit`](https://github.com/go-macos/appkit) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/appkit) |
 | [`audiotoolbox`](https://github.com/go-macos/audiotoolbox) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/audiotoolbox) |
@@ -30,7 +31,9 @@ its generated API reference.
 | [`launchagent`](https://github.com/go-macos/launchagent) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/launchagent) |
 | [`localauthentication`](https://github.com/go-macos/localauthentication) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/localauthentication) |
 | [`metal`](https://github.com/go-macos/metal) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/metal) |
+| [`metallib`](https://github.com/go-macos/metallib) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/metallib) |
 | [`multitouch`](https://github.com/go-macos/multitouch) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/multitouch) |
+| [`netfs`](https://github.com/go-macos/netfs) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/netfs) |
 | [`notify`](https://github.com/go-macos/notify) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notify) |
 | [`objc`](https://github.com/go-macos/objc) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/objc) |
 | [`pointer`](https://github.com/go-macos/pointer) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/pointer) |
