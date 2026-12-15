@@ -45,5 +45,16 @@ its generated API reference.
 | [`videotoolbox`](https://github.com/go-macos/videotoolbox) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/videotoolbox) |
 | [`virtualdisplay`](https://github.com/go-macos/virtualdisplay) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/virtualdisplay) |
 
+## Capturing an application's window {#sccheck-app}
+
+`screencapture` v0.3.0 ships `sccheck`, a small command that checks a capture end
+to end. `sccheck -app <name|bundle-id> [-out <png>]` captures the main window of
+an application, matched by bundle ID or by case-insensitive name, to a PNG, even
+when other windows cover it (ScreenCaptureKit captures occluded windows) and
+without ever focusing or raising the application. An unknown name lists the
+applications that have windows. The PNG is refused inside a git work tree and
+defaults to a directory under the user's configuration directory. In Go,
+`(*Content).WindowsOfApp` returns an application's windows, main window first.
+
 Descriptions live on the repositories themselves rather than being copied here, so
 there is one place to correct when one changes.
