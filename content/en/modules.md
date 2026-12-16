@@ -5,7 +5,7 @@ weight: 20
 
 # Modules {#modules}
 
-The 34 modules of **go-macos**. Each links to its source and to
+The 35 modules of **go-macos**. Each links to its source and to
 its generated API reference.
 
 | Module | Reference |
