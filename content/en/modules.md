@@ -5,7 +5,7 @@ weight: 20
 
 # Modules {#modules}
 
-The 35 modules of **go-macos**. Each links to its source and to
+The 36 modules of **go-macos**. Each links to its source and to
 its generated API reference.
 
 | Module | Reference |
@@ -35,6 +35,7 @@ its generated API reference.
 | [`multitouch`](https://github.com/go-macos/multitouch) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/multitouch) |
 | [`netfs`](https://github.com/go-macos/netfs) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/netfs) |
 | [`notch`](https://github.com/go-macos/notch) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notch) |
+| [`notchd`](https://github.com/go-macos/notchd) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notchd) |
 | [`notify`](https://github.com/go-macos/notify) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notify) |
 | [`objc`](https://github.com/go-macos/objc) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/objc) |
 | [`pointer`](https://github.com/go-macos/pointer) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/pointer) |
@@ -45,6 +46,17 @@ its generated API reference.
 | [`usernotifications`](https://github.com/go-macos/usernotifications) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/usernotifications) |
 | [`videotoolbox`](https://github.com/go-macos/videotoolbox) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/videotoolbox) |
 | [`virtualdisplay`](https://github.com/go-macos/virtualdisplay) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/virtualdisplay) |
+
+## One owner for the notch {#notchd}
+
+`notchd` is a menu-bar-less `notchd.app` daemon that alone owns the MacBook
+notch, through `notch`. Go programs register with it over Connect, gRPC or
+gRPC-Web on a Unix socket in the user's configuration directory (mode 0600,
+no TCP), then set ears, show menus and send queued notifications; everything a
+program shows vanishes when its session ends. `curl --unix-socket` works for
+the unary JSON calls, and the repository carries a Go client package. See the
+[README](https://github.com/go-macos/notchd#readme) for the API, the limits and
+the security model.
 
 ## Capturing an application's window {#sccheck-app}
 
