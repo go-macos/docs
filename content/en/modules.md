@@ -34,6 +34,7 @@ its generated API reference.
 | [`metallib`](https://github.com/go-macos/metallib) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/metallib) |
 | [`multitouch`](https://github.com/go-macos/multitouch) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/multitouch) |
 | [`netfs`](https://github.com/go-macos/netfs) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/netfs) |
+| [`notch`](https://github.com/go-macos/notch) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notch) |
 | [`notify`](https://github.com/go-macos/notify) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/notify) |
 | [`objc`](https://github.com/go-macos/objc) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/objc) |
 | [`pointer`](https://github.com/go-macos/pointer) | [pkg.go.dev](https://pkg.go.dev/github.com/go-macos/pointer) |
