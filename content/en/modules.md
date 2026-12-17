@@ -54,7 +54,11 @@ notch, through `notch`. Go programs register with it over Connect, gRPC or
 gRPC-Web on a Unix socket in the user's configuration directory (mode 0600,
 no TCP), then set ears, show menus and send queued notifications; everything a
 program shows vanishes when its session ends. `curl --unix-socket` works for
-the unary JSON calls, and the repository carries a Go client package. See the
+the unary JSON calls, and the repository carries a Go client package. Every
+release carries `Notchd-<tag>-arm64.dmg` and `Notchd-<tag>-amd64.dmg`, each
+with a SHA-256: drag the app to Applications and open it (no root helper; it
+is not signed with a Developer ID, so Gatekeeper asks once, see the README).
+See the
 [README](https://github.com/go-macos/notchd#readme) for the API, the limits and
 the security model.
 
