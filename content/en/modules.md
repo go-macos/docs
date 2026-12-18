@@ -58,7 +58,12 @@ the unary JSON calls, and the repository carries a Go client package. Since
 v0.2.0 each release carries `Notchd-<tag>-arm64.dmg` and
 `Notchd-<tag>-amd64.dmg`, each with a SHA-256: drag the app to Applications and
 open it (no root helper; it is not signed with a Developer ID, so Gatekeeper
-refuses the first launch until you allow it, see the README).
+refuses the first launch until you allow it, see the README). Since v0.4.1 each
+release also carries an unsigned Installer package, `Notchd-<tag>-<arch>.pkg`
+(no install scripts), and the app's executable is the lower-case
+`Notchd.app/Contents/MacOS/notchd`. Each launch links `~/.local/bin/notchd` to
+it (never overwriting a file or a foreign link), so `notchd ctl ping` works from
+a shell once `~/.local/bin` is on your `PATH`.
 See the
 [README](https://github.com/go-macos/notchd#readme) for the API, the limits and
 the security model.
