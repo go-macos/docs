@@ -83,6 +83,18 @@ accepts optional `vet-tags` and `build` inputs. The README states the residual
 risks (the root-owned `softnet` copy, VPN egress) and the runner `PATH`; see
 the [README](https://github.com/go-macos/tartrunner#readme).
 
+Since v0.3.0 `install-agent` writes its LaunchAgent through `launchagent`, below.
+
+## Starting a program at login {#launchagent}
+
+`launchagent` keeps a program running across logouts and restarts:
+`SMAppService` when the process runs inside an application bundle, a plist in
+`~/Library/LaunchAgents` otherwise, and it says which one it used. Since v0.1.0
+the plist can also carry `ThrottleInterval` and `Environment`; it is written
+atomically, and a string XML cannot carry is refused before anything is written.
+The plist is a readable file (mode 0644), so put no secret in `Environment`. `SMAppService` ignores both fields: the bundle's own plist
+decides. See the [README](https://github.com/go-macos/launchagent#readme).
+
 ## Capturing an application's window {#sccheck-app}
 
 `screencapture` v0.3.0 ships `sccheck`, a small command that checks a capture end
