@@ -68,6 +68,21 @@ See the
 [README](https://github.com/go-macos/notchd#readme) for the API, the limits and
 the security model.
 
+## macOS CI on your own Mac {#tartrunner}
+
+`tartrunner` is a command (not a library) that runs GitHub Actions macOS jobs
+on a local Apple Silicon machine, each job in a throw-away
+[Tart](https://tart.run) virtual machine cloned from a baked image and
+destroyed afterwards. It replaces hosted `macos-latest` jobs that are often
+never acquired. `tartrunner bake` builds the image (the Go archive checksum is
+read from go.dev at bake time), `tartrunner run` serves jobs,
+`tartrunner install-agent` keeps it running as a user LaunchAgent and
+`tartrunner doctor` checks the setup. Repositories reach the runner group only
+through one pinned reusable workflow, `darwin.yml`, which takes no secret and
+accepts optional `vet-tags` and `build` inputs. The README states the residual
+risks (the root-owned `softnet` copy, VPN egress) and the runner `PATH`; see
+the [README](https://github.com/go-macos/tartrunner#readme).
+
 ## Capturing an application's window {#sccheck-app}
 
 `screencapture` v0.3.0 ships `sccheck`, a small command that checks a capture end
